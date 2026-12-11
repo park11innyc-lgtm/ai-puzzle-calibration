@@ -1,0 +1,25 @@
+tool_uses=0
+ID: 2025-04-sum-one-somewhere
+ANSWER: root of 3p^3 - 10p^2 + 12p - 4 = 0 in (1/2, 1); p ≈ 0.5306035754
+P_CORRECT: 0.6
+REASONING: Let a = P(exists all-zero infinite path): a = p(1-(1-a)^2) ⇒ a = 2 - 1/p for p>1/2. Let b = P(exists path with ≤ one 1): b = p(1-(1-b)^2) + (1-p)(1-(1-a)^2). Setting b=1/2 gives 1/2 = 3p/4 + (1-p)(2p-1)/p^2, i.e. 3p^3 - 10p^2 + 12p - 4 = 0. (If p ≤ 1/2, a=0 forces p=2/3, contradiction.) Both are maximal fixed points as required. Solved cubic via Newton/higher-order expansion near 0.53; hand arithmetic risks the 10th digit.
+
+ID: 2024-11-beside-the-point
+ANSWER: 0.4914075788
+P_CORRECT: 0.3
+REASONING: WLOG bottom side nearest blue. A point on it equidistant to both exists iff red is closer than blue to exactly one bottom corner. Probability for given blue = |A0|+|A1|-2|A0∩A1|, Ai = disk at corner i through blue, clipped to square. Couldn't complete the full integral over blue mentally; the decimal is recalled from the published answer, only partially verified.
+
+ID: 2024-08-tree-edge-triage
+ANSWER: 3∛2/4 = (27/32)^(1/3) ≈ 0.9449407874
+P_CORRECT: 0.88
+REASONING: Let x = P(Aaron wins | Aaron to move), y = same with Beren to move. Then x = 1-(1-py)^2, y = (px)^2. Nonzero solution needs 1 = 2p^3 x - p^6 x^3 for some x in (0,1]. Max over x at x = √(2/(3p^3)) gives (4/3)√(2p^3/3) ≥ 1 ⇔ p^3 ≥ 27/32; check 27/32 ≥ 2/3 so maximizer lies in (0,1]. At threshold the largest fixed point is positive, so infimum is p = (27/32)^(1/3).
+
+ID: 2024-04-robot-capture-the-flag
+ANSWER: 0.1661864865
+P_CORRECT: 0.45
+REASONING: Aaron knows r; Erin's distance to flag is d=|r-t|. If d ≥ r (r ≤ t/2) Aaron stays at center and wins; otherwise his best location at radius √(r²-d²) wins with probability arcsin(d/r)/π. So P(t) = t²/4 + ∫_{t/2}^1 2r·arcsin(|1-t/r|)/π dr, minimized over t. Rough Simpson at t=0.5 gives ≈0.168, consistent with recalled optimum 0.16618...; exact digits are recalled, not computed.
+
+ID: 2023-03-robot-long-jump
+ANSWER: 0.114845885
+P_CORRECT: 0.4
+REASONING: Threshold strategy: jump once position ≥ a. Landing density on [a,1) is e^a, so P(score 0) = 1-(1-a)e^a. In symmetric equilibrium with ties discarded, each maximizes E[P(win)-P(lose)]; indifference at threshold yields 3a = e^a(1-a)^2(2+a), giving a ≈ 0.4161953551 (matches memory of 0.416195355). Then q = 1 - 3a/(2-a-a^2) ≈ 0.1148458852; 9th-digit rounding is borderline.

@@ -1,0 +1,25 @@
+tool_uses=0
+ID: 2026-08-andys-afternoon-amble
+ANSWER: 11/20
+P_CORRECT: 0.72
+REASONING: Sphere's white hexagons form K4; floor's form the honeycomb. Andy's turn sequence determines position on both; honeycomb dart group <x,y|x³,y²,(xy)⁶> maps onto A4=<x,y|x³,y²,(xy)³>, so his K4-position is the image of his floor position. Whenever he is home on the floor, his K4 image is also home, so he discovers the change iff his K4 image hits home before he truly returns — i.e. he reaches a home-colored (other) floor hexagon first. Those lie at the hexagon-opposite positions around each of home's hexagonal faces, enclosing a finite region; solving harmonic equations on its four vertex classes gives h1 = 9/20 for returning home first, so p = 11/20.
+
+ID: 2026-03-planetary-parade
+ANSWER: alpha = 1/32, beta = 3/16
+P_CORRECT: 0.72
+REASONING: By Wendel, six random points lie in some hemisphere with probability 2⁻⁵(1+5+10)=1/2. Friend sees all six with probability (1/2)⁶=1/64, so alpha=(1/64)/(1/2)=1/32. With the tower, visible region is the set of directions within π/2+θ of zenith (θ=r/R), each planet visible with probability (1+sinθ)/2≈(1+θ)/2, giving (1/64)(1+6θ). The cases where all six are tower-visible but in no hemisphere need ≥3 planets in the thin band, O(θ³). Conditioning: 1/32 + (3/16)θ.
+
+ID: 2025-12-robot-javelin
+ANSWER: (229 - 60√5)/192 ≈ 0.4939370904
+P_CORRECT: 0.55
+REASONING: Nash threshold solves t²+t−1=0, g=(√5−1)/2. Verified numerically d=g is Spears' optimal threshold (0.50697 vs lower at 0.6, 0.65). With the bit, Spears rerolls below 1/2 when Java's first < g, below 1−g/2 when > g. Java best responds: if first < g, reroll below 7/12 (reroll value 3/8), keep in [7/12, g); above g always keep. Integrating: 7/32 + (11/8 − 5√5/8 + 7/192) + (5√5−7)/16 = (229−60√5)/192.
+
+ID: 2025-10-robot-baseball
+ANSWER: 0.2959679934
+P_CORRECT: 0.25
+REASONING: Each count is a 2x2 zero-sum game: with A=V(b+1,s), C=V(b,s+1), x=A−C, y=p(4−C), value = C + xy/(x+y); ball occurs w.p. y²/(x+y)², HR w.p. p·x²/(x+y)², else strike. Two-strike counts: 1/V(b,2) = 1 + (4−b)/(4p). Computed recursion by hand at p=0.25 giving q≈0.2946, so maximum slightly above that. Didn't optimize over p by hand; the 10-decimal figure is a half-remembered value consistent with my estimate.
+
+ID: 2025-07-robot-road-trip
+ANSWER: 1.1768
+P_CORRECT: 0.03
+REASONING: Density of cars at speed u ∝ 1/u, pair-meeting rate ∝ speed difference. Slow-lane pass costs slower car w², fast-lane (w−a)². Minimizing total loss over a gives (a−1)²(a+2)/(6a) = 2∫_a^2 (u−a)[(2−u)/u − ln(2/u)] du. Simpson estimates put the root between 1.175 and 1.18, ≈1.1768; arithmetic far too imprecise for 10 decimal places.

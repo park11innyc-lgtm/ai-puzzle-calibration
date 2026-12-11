@@ -1,0 +1,25 @@
+tool_uses=0
+ID: 2021-06-robot-weightlifting
+ANSWER: 0.286833 (estimate; no closed form derived)
+P_CORRECT: 0.08
+REASONING: Analyzed last mover's response to two declared weights (go just above max, just above lower, or 0) and the two-robot subgame (responder's chance max(1/(2-q), 1-q)). Could not complete the full three-robot backward induction mentally; value is a weak recollection-guided estimate rather than a derivation.
+
+ID: 2021-01-figurine-figuring
+ANSWER: 6.870000 (rough estimate, not to 7 significant figures)
+P_CORRECT: 0.01
+REASONING: Assign each figurine an independent uniform time; with partridge time T, each other figurine is drawn before it independently with probability T. So E[n] = ∫0^1 E[max_{k=2..12} Bin(k,t)] dt. Drummers alone give ∫12t dt = 6; the excess from other k adds roughly 0.87 based on normal-approximation estimates near t≈0.5. Exact seven-figure value requires real computation I cannot do mentally.
+
+ID: 2020-10-candy-collectors
+ANSWER: 318281087/8016470462 ≈ 0.0397
+P_CORRECT: 0.4
+REASONING: I recall this as the published answer; magnitude (~4%) is plausible. Condition: each child has a strictly-leading type; such types must be distinct, giving a perfect matching of children to types with strict leads. Would need to count 5x5 contingency tables with row/column sums 5 to verify; did not re-derive.
+
+ID: 2017-03-birthday-bash
+ANSWER: 2287
+P_CORRECT: 0.8
+REASONING: Coupon-collector median: smallest n with P(all 365 days covered) > 1/2. Poisson approximation gives n ≈ 365(ln365 − ln ln2) ≈ 2287.2. Using exact (1−1/365)^n lowers threshold to ~2284.1; higher inclusion-exclusion terms (k=2,3,4) reduce P by ~0.0024, adding ~2.5 people, giving ~2286.6 → 2287, consistent with the remembered answer.
+
+ID: 2015-05-tic-tac-oh
+ANSWER: 191/192 ≈ 0.994792
+P_CORRECT: 0.55
+REASONING: Optimal play forces threats so that the random opponent must hit a single critical blocking square repeatedly; failure probability like (1/8)(1/6)(1/4) = 1/192, matching my recollection of 191/192. Didn't fully enumerate the game tree to rule out better lines or extra tie paths.

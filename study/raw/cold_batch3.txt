@@ -1,0 +1,25 @@
+tool_uses=0
+ID: 2022-07-andys-morning-stroll
+ANSWER: 0.4337899
+P_CORRECT: 0.3
+REASONING: On the soccer ball, white hexagons form the dodecahedron graph (20 vertices, 3-regular), so by Kac's lemma the expected return time is 20. On the infinite honeycomb lattice the walk is recurrent with returns only at even steps; p = 1 - P(first return <= 20). Verified early first-return probabilities f2=1/3, f4=2/27, but computing the full series through step 20 mentally is infeasible; the value is recalled rather than fully derived.
+
+ID: 2022-05-robot-updated-swimming-trials
+ANSWER: 0.999560
+P_CORRECT: 0.15
+REASONING: At N=8 spreading fuel over all races beats discrete. Equilibrium mixes discrete with probability p and a spread allotment otherwise; p is found by equating the payoffs of discrete and the spread strategy against the mixed population. Could not solve that equation analytically without computation; value is a hazy recollection, so confidence is low.
+
+ID: 2021-12-robot-archery
+ANSWER: 0.1834376509
+P_CORRECT: 0.6
+REASONING: Shot k is a record with probability 1/k, independently. Enumerated record/non-record sequences until three robots are eliminated, tracking the queue and summing Darrin-wins cases. By record count m: m<=3 contributes 74/420, m=4 adds 27/5760, m=5 adds ~0.002138, totaling ~0.18302; tail (m>=6) estimated ~0.0004, giving ~0.1834, which matches the exact value I recall.
+
+ID: 2021-10-robot-swimming-trials
+ANSWER: 8, 0.334578
+P_CORRECT: 0.7
+REASONING: Best deviation is putting positive fuel in every race; you win iff some race receives none of the other 3N-1 discrete robots. For N=7 that probability (~0.2961) is below the discrete payoff (~0.3202), so discrete holds. For N=8, inclusion-exclusion over 23 robots and 8 races gives 0.3709157 - 0.0374599 + 0.0011309 - 0.0000083 ≈ 0.334578, exceeding discrete's (1-(7/8)^24)/3 ≈ 0.31981, so N=8 is smallest.
+
+ID: 2021-08-robot-tug-of-war
+ANSWER: -0.1508874
+P_CORRECT: 0.25
+REASONING: Set up coupled integral equations for each robot's win probability given position and whose turn it is; differentiating yields linear ODEs with trigonometric/exponential solutions, and the 50-50 start is where the first robot's win probability equals 1/2. Did not finish the derivation; value is from memory and magnitude (~0.15) is plausible.
