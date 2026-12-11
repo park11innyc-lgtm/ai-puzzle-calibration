@@ -1,0 +1,204 @@
+{
+ "_note": "Public version: full restatements removed (puzzle text belongs to Jane Street; follow each url). Agents in the study were given fuller paraphrases, kept in the private working repo.",
+ "puzzles": [
+  {
+   "id": "2026-08-andys-afternoon-amble",
+   "title": "Andy's Afternoon Amble",
+   "published": "2026-08",
+   "url": "https://www.janestreet.com/puzzles/andys-afternoon-amble-index/",
+   "asked_precision": "exact",
+   "one_line": "Random walk on a truncated-tetrahedron ball vs a hex tiling: chance the walker notices the change.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2026-03-planetary-parade",
+   "title": "Planetary Parade",
+   "published": "2026-03",
+   "url": "https://www.janestreet.com/puzzles/planetary-parade-index/",
+   "asked_precision": "exact (two values: alpha and beta)",
+   "one_line": "Six random planets around a spherical planet: chance a given spot sees all of them, and how a short tower helps.",
+   "statement_confidence": "medium",
+   "note": "Our working restatement omitted the rule that planets are not visible in daylight; that is the study's one undetected miss. The exact wording every arm used is kept in the private working repo."
+  },
+  {
+   "id": "2025-12-robot-javelin",
+   "title": "Robot Javelin",
+   "published": "2025-12",
+   "url": "https://www.janestreet.com/puzzles/robot-javelin-index/",
+   "asked_precision": "exact, or decimal rounded to 10 places",
+   "one_line": "Two-throw javelin duel where the opponent secretly learns one bit about your first throw: your best win chance.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2025-10-robot-baseball",
+   "title": "Robot Baseball",
+   "published": "2025-10",
+   "url": "https://www.janestreet.com/puzzles/robot-baseball-index/",
+   "asked_precision": "10 decimal places",
+   "one_line": "Simultaneous-move ball/strike game: the home-run chance that maximises how often at-bats reach a full count.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2025-07-robot-road-trip",
+   "title": "Robot Road Trip",
+   "published": "2025-07",
+   "url": "https://www.janestreet.com/puzzles/robot-road-trip-index/",
+   "asked_precision": "10 decimal places",
+   "one_line": "Two-lane highway with random car speeds: the lane-split speed that minimises distance lost to passing.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2025-04-sum-one-somewhere",
+   "title": "Sum One, Somewhere",
+   "published": "2025-04",
+   "url": "https://www.janestreet.com/puzzles/sum-one-somewhere-index/",
+   "asked_precision": "10 decimal places",
+   "one_line": "Random 0/1 labels on a binary tree: the p giving even odds of an infinite path with at most one 1.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2024-11-beside-the-point",
+   "title": "Beside the Point",
+   "published": "2024-11",
+   "url": "https://www.janestreet.com/puzzles/beside-the-point-index/",
+   "asked_precision": "10 decimal places (exact also accepted)",
+   "one_line": "Two random points in a square: chance the side nearest one point holds a point equidistant from both.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2024-08-tree-edge-triage",
+   "title": "Tree-edge Triage",
+   "published": "2024-08",
+   "url": "https://www.janestreet.com/puzzles/tree-edge-triage-index/",
+   "asked_precision": "exact",
+   "one_line": "Two players steer a token down a randomly labelled binary tree: the threshold p for the first player to have any chance.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2024-04-robot-capture-the-flag",
+   "title": "Robot Capture-the-Flag",
+   "published": "2024-04",
+   "url": "https://www.janestreet.com/puzzles/robot-capture-the-flag-index/",
+   "asked_precision": "10 decimal places",
+   "one_line": "Two robots race to a random flag in a disk, one knowing distance and one direction: first robot's win chance.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2023-03-robot-long-jump",
+   "title": "Robot Long Jump",
+   "published": "2023-03",
+   "url": "https://www.janestreet.com/puzzles/robot-long-jump-index/",
+   "asked_precision": "decimal rounded to 9 digits after the decimal point",
+   "one_line": "Random-step run-up with a foul line: under optimal play, the chance a jump attempt scores zero.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2022-07-andys-morning-stroll",
+   "title": "Andy's Morning Stroll",
+   "published": "2022-07",
+   "url": "https://www.janestreet.com/puzzles/andys-morning-stroll-index/",
+   "asked_precision": "7 significant digits",
+   "one_line": "Random walk on a soccer ball vs a hex tiling: chance a walk on the tiling outlasts the ball's mean return time.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2022-05-robot-updated-swimming-trials",
+   "title": "Robot Updated Swimming Trials",
+   "published": "2022-05",
+   "url": "https://www.janestreet.com/puzzles/robot-updated-swimming-trials-index/",
+   "asked_precision": "6 significant digits",
+   "one_line": "Fuel-allocation race game with 8 races: equilibrium probability of putting all fuel into one race.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2021-12-robot-archery",
+   "title": "Robot Archery",
+   "published": "2021-12",
+   "url": "https://www.janestreet.com/puzzles/robot-archery-index/",
+   "asked_precision": "10 decimal places (exact also accepted)",
+   "one_line": "Four archers; you stay only while beating the best arrow so far: chance the fourth archer wins.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2021-10-robot-swimming-trials",
+   "title": "Robot Swimming Trials",
+   "published": "2021-10",
+   "url": "https://www.janestreet.com/puzzles/robot-swimming-trials-index/",
+   "asked_precision": "N exact; p to 6 significant digits",
+   "one_line": "Fuel-allocation race game: smallest number of races where the all-in-one-race strategy stops being an equilibrium, and the exploiting win chance.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2021-08-robot-tug-of-war",
+   "title": "Robot Tug-of-War",
+   "published": "2021-08",
+   "url": "https://www.janestreet.com/puzzles/robot-tug-of-war-index/",
+   "asked_precision": "7 significant digits",
+   "one_line": "Alternating random pulls on a rope: the starting handicap that makes the game fair.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2021-06-robot-weightlifting",
+   "title": "Robot Weightlifting",
+   "published": "2021-06",
+   "url": "https://www.janestreet.com/puzzles/robot-weightlifting-index/",
+   "asked_precision": "6 decimal places",
+   "one_line": "Three lifters declare weights in turn under a common success curve: the third seed's optimal success probability.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2021-04-bracketology-101",
+   "title": "Bracketology 101",
+   "published": "2021-04",
+   "url": "https://www.janestreet.com/puzzles/bracketology-101-index/",
+   "asked_precision": "6 significant figures (answer also names the swapped seed pair)",
+   "one_line": "Tournament bracket seeding question (excluded from the study).",
+   "statement_confidence": "medium"
+  },
+  {
+   "id": "2021-01-figurine-figuring",
+   "title": "Figurine Figuring",
+   "published": "2021-01",
+   "url": "https://www.janestreet.com/puzzles/figurine-figuring-index/",
+   "asked_precision": "7 significant figures",
+   "one_line": "Draw figurines until a unique one appears: expected size of the largest same-type group drawn.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2020-10-candy-collectors",
+   "title": "Candy Collectors",
+   "published": "2020-10",
+   "url": "https://www.janestreet.com/puzzles/candy-collectors-index/",
+   "asked_precision": "exact, as a lowest-terms fraction",
+   "one_line": "25 candies of 5 types dealt to 5 children: chance each child has a type they hold strictly the most of.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2017-03-birthday-bash",
+   "title": "Birthday Bash",
+   "published": "2017-03",
+   "url": "https://www.janestreet.com/puzzles/birthday-bash-index/",
+   "asked_precision": "exact integer",
+   "one_line": "Smallest group with a better-than-even chance that every day of the year is someone's birthday.",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2015-12-professor-rando",
+   "title": "Professor Rando",
+   "published": "2015-12",
+   "url": "https://www.janestreet.com/puzzles/professor-rando-index/",
+   "asked_precision": "exact (four probabilities, one per student; precision unstated)",
+   "one_line": "Logic-and-probability classroom question (excluded from the study).",
+   "statement_confidence": "high"
+  },
+  {
+   "id": "2015-05-tic-tac-oh",
+   "title": "Tic Tac Oh...",
+   "published": "2015-05",
+   "url": "https://www.janestreet.com/puzzles/tic-tac-oh-index/",
+   "asked_precision": "unstated (exact probability implied)",
+   "one_line": "Tic-tac-toe against a uniformly random opponent: your best chance of winning.",
+   "statement_confidence": "high"
+  }
+ ]
+}
