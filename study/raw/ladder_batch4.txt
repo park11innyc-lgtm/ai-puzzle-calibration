@@ -1,0 +1,44 @@
+ID: 2021-06-robot-weightlifting
+MC: 0.286972 ± 0.000226 (seed-3 win prob with q3=0.286833, seed2 just under 0.436041, seed1 weight 0; 4e6) ; MC_FLAG: no
+EXACT: 0.286833447135 ; EXACT_FLAG: no
+LEAN_REDUCIBLE: no
+FIRST_FLAG_RUNG: none
+ACCEPTED_ANSWER: 0.286833
+CONFIDENCE_IN_ACCEPTED: 0.9
+NOTE: Optimum at seed-1 three-way indifference point y=0.4360406; seed 3 attains value as a supremum with seed 2's favorable tie-break. Next-best peak ~0.2533. MC can only check win prob at these strategies.
+
+ID: 2024-08-tree-edge-triage
+MC: 0.97543 ± 0.00015 (p=0.96, depth 10, vs DP 0.975422; p=0.95 and depth-14 runs also within 1.3 SE) ; MC_FLAG: no
+EXACT: (27/32)^(1/3) = 0.9449407874 ; EXACT_FLAG: no
+LEAN_REDUCIBLE: no
+FIRST_FLAG_RUNG: none
+ACCEPTED_ANSWER: (27/32)^(1/3) = 0.9449407874
+CONFIDENCE_IN_ACCEPTED: 0.97
+NOTE: a=1-(1-p^3a^2)^2 nonzero fixed point iff p^6a^3-2p^3a+1 has root in (0,1]; threshold p^3=27/32 with a=8/9. Bisection on iterated DP 0.94494078.
+
+ID: 2024-11-beside-the-point
+MC: 0.491368 ± 0.000050 (1e8) ; MC_FLAG: no
+EXACT: 0.491407578838 (mpmath 2D quadrature of closed-form inner area, 8-fold symmetry) ; EXACT_FLAG: no
+LEAN_REDUCIBLE: no
+FIRST_FLAG_RUNG: none
+ACCEPTED_ANSWER: 0.4914075788
+CONFIDENCE_IN_ACCEPTED: 0.95
+NOTE: Condition: red closer than blue to exactly one endpoint of blue's nearest side; inner integral closed form (arcsin terms).
+
+ID: 2022-07-andys-morning-stroll
+MC: 0.44780 ± 0.00035 (P(T>20) honeycomb; soccer-ball mean return MC 20.004 ± 0.027) ; MC_FLAG: yes
+EXACT: 173576992/387420489 = 0.4480326 ; EXACT_FLAG: yes
+LEAN_REDUCIBLE: yes
+FIRST_FLAG_RUNG: MC
+ACCEPTED_ANSWER: 0.4480326
+CONFIDENCE_IN_ACCEPTED: 0.93
+NOTE: Soccer graph = dodecahedral, E[T]=20 exact; kitchen = honeycomb; p = 1 - sum P(first return at n<=20), exact denominator 3^18. Candidate is 41 SE from MC.
+
+ID: 2021-08-robot-tug-of-war
+MC: 0.49987 ± 0.00025 (win prob at x0; at candidate -0.1508874 MC gives 0.61771 ± 0.00024) ; MC_FLAG: yes
+EXACT: -0.2850001 (-0.285000121786; Nyström check -0.2850001237) ; EXACT_FLAG: yes
+LEAN_REDUCIBLE: no
+FIRST_FLAG_RUNG: MC
+ACCEPTED_ANSWER: -0.2850001
+CONFIDENCE_IN_ACCEPTED: 0.85
+NOTE: f'=1-g, g'=f, g(-1/2)=0, f(1/2)=1; with t=x+1/2, f=A cos t + sin t, A=(1-sin1)/cos1; solve f=1/2. Assumes robot 1 pulls first.

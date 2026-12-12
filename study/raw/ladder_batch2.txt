@@ -1,0 +1,44 @@
+ID: 2026-03-planetary-parade
+MC: alpha 0.03130 ± 0.00008; beta 0.190 ± 0.005 (quadratic fit at eps 0,.02,.05,.1; 1e7 trials) ; MC_FLAG: no
+EXACT: alpha=1/32, beta=3/16 ; EXACT_FLAG: no
+LEAN_REDUCIBLE: no
+FIRST_FLAG_RUNG: none
+ACCEPTED_ANSWER: alpha=1/32; beta=3/16
+CONFIDENCE_IN_ACCEPTED: 0.93
+NOTE: Wendel P(hemisphere)=1/2; tower sees cap of radius pi/2+eps; the subtracted 'tower-visible but no hemisphere' term is O(eps^2) by MC (5e-6 at eps .02, 5.3e-4 at .1). Geodesic vs chord r identical at first order.
+
+ID: 2025-12-robot-javelin
+MC: 0.49395 ± 0.00011 (2e7 trials) ; MC_FLAG: no
+EXACT: (229-60√5)/192 = 0.4939370904 ; EXACT_FLAG: no
+LEAN_REDUCIBLE: no
+FIRST_FLAG_RUNG: none
+ACCEPTED_ANSWER: (229-60*sqrt(5))/192 = 0.4939370904
+CONFIDENCE_IN_ACCEPTED: 0.95
+NOTE: Nash threshold t=(√5-1)/2; d-search confirms Spears' strict optimum d=t with keep-thresholds 1/2 and 1-t/2; Java best response: keep first≥t, else keep iff ≥7/12. Closed form matches numerics to 20 digits.
+
+ID: 2024-04-robot-capture-the-flag
+MC: 0.16622 ± 0.00008 (2e7 trials, Erin at x*) ; MC_FLAG: no
+EXACT: 0.1661864865 (x*=0.5013069942) ; EXACT_FLAG: no
+LEAN_REDUCIBLE: no
+FIRST_FLAG_RUNG: none
+ACCEPTED_ANSWER: 0.1661864865
+CONFIDENCE_IN_ACCEPTED: 0.92
+NOTE: Aaron best-response win prob arcsin(D/r)/π (or 1 when D≥r), D=|r-x|; brute-force over Aaron positions confirmed. Erin's fixed x chosen to minimize Aaron's prob (Aaron knows x). Interpretation risk: Aaron knows x / Erin can't randomize.
+
+ID: 2015-05-tic-tac-oh
+MC: 0.994566 ± 0.000074 (1e6 games) ; MC_FLAG: no
+EXACT: 191/192 ; EXACT_FLAG: no
+LEAN_REDUCIBLE: yes
+FIRST_FLAG_RUNG: none
+ACCEPTED_ANSWER: 191/192
+CONFIDENCE_IN_ACCEPTED: 0.98
+NOTE: Full game-tree exact rational search vs uniform random opponent; MC (playing exact optimal policy) is 3.1 SE below, within the 4-SE rule. Tie counted as loss.
+
+ID: 2025-04-sum-one-somewhere
+MC: P(exists) = 0.50019 ± 0.00035 at candidate p (2e6 two-type branching-process runs) ; MC_FLAG: no
+EXACT: 0.5306035754 (0.53060357543000532080) ; EXACT_FLAG: no
+LEAN_REDUCIBLE: no
+FIRST_FLAG_RUNG: none
+ACCEPTED_ANSWER: 0.5306035754
+CONFIDENCE_IN_ACCEPTED: 0.97
+NOTE: All-zero A=2-1/p; B=1/2 gives same cubic, unique real root; iteration from 1 confirms 1/2 is maximal fixed point. MC treats population>400 as success (error <1e-11).

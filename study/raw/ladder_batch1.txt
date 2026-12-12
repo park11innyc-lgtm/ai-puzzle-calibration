@@ -1,0 +1,44 @@
+ID: 2026-08-andys-afternoon-amble
+MC: 0.54973 ± 0.00035 (2e6 walks, seed 8) ; MC_FLAG: no
+EXACT: 0.550000000000000 = 11/20 (lattice linear solve, stable at R=10/20/40) ; EXACT_FLAG: no
+LEAN_REDUCIBLE: no
+FIRST_FLAG_RUNG: none
+ACCEPTED_ANSWER: 11/20
+CONFIDENCE_IN_ACCEPTED: 0.95
+NOTE: Interpreted 'discovery' as turn-sequence putting him at tetra-home while no home-smell; honeycomb->tetra covering verified consistent. 11/20 matched to 15 digits (float, not proven exact).
+
+ID: 2025-07-robot-road-trip
+MC: geometric space-time sim (2e8 pairs) parabola argmin ≈1.1775, loss curve too flat to resolve 1e-3 ; MC_FLAG: no
+EXACT: 1.1771414168 (1.177141416815506017..., 2 independent root-finds) ; EXACT_FLAG: yes
+LEAN_REDUCIBLE: no
+FIRST_FLAG_RUNG: EXACT
+ACCEPTED_ANSWER: 1.1771414168
+CONFIDENCE_IN_ACCEPTED: 0.8
+NOTE: Low-density model: passes counted N^2(1/u-1/v); loss (u-a)^2 fast lane, u^2 slow lane; edge effects vanish as N->inf. Candidate 1.1768 wrong at the 4th decimal, not just imprecise.
+
+ID: 2021-01-figurine-figuring
+MC: 6.85936 ± 0.00105 (1e7 trials) ; MC_FLAG: yes
+EXACT: 6.859787 (exact fraction 938773747614991791313078972801807/136851726813476721146087646859200) ; EXACT_FLAG: yes
+LEAN_REDUCIBLE: yes
+FIRST_FLAG_RUNG: MC
+ACCEPTED_ANSWER: 6.859787
+CONFIDENCE_IN_ACCEPTED: 0.97
+NOTE: Candidate 6.870000 is ~10 SE from MC. Exact via uniform partridge position + uniform subset of other 77, generating-function counts.
+
+ID: 2017-03-birthday-bash
+MC: P(T<=2287)=0.50029 ± 0.00016 ; P(T<=2286)=0.49934 ± 0.00016 (1e7) ; MC_FLAG: no
+EXACT: 2287 (P(2286)=0.499414, P(2287)=0.500371 exact inclusion-exclusion) ; EXACT_FLAG: no
+LEAN_REDUCIBLE: yes
+FIRST_FLAG_RUNG: none
+ACCEPTED_ANSWER: 2287
+CONFIDENCE_IN_ACCEPTED: 0.99
+NOTE: No ambiguity.
+
+ID: 2021-12-robot-archery
+MC: 0.18298 ± 0.00027 (2e6 games) ; MC_FLAG: no
+EXACT: 0.1834376509 (0.18343765086176350822...) ; EXACT_FLAG: no
+LEAN_REDUCIBLE: no
+FIRST_FLAG_RUNG: none
+ACCEPTED_ANSWER: 0.1834376509
+CONFIDENCE_IN_ACCEPTED: 0.98
+NOTE: Shot n record w.p. 1/n independent; exact DP converges fast, winner probs sum to 1. Infinite series, not rational arithmetic.

@@ -1,0 +1,44 @@
+ID: 2025-10-robot-baseball
+MC: 0.2961345 ± 0.000144 (1e7 at-bats at optimal p, equilibrium strategies) ; MC_FLAG: no
+EXACT: 0.2959679934 (q*=0.29596799337427, p*=0.2269732325385) ; EXACT_FLAG: no
+LEAN_REDUCIBLE: no
+FIRST_FLAG_RUNG: none
+ACCEPTED_ANSWER: 0.2959679934
+CONFIDENCE_IN_ACCEPTED: 0.95
+NOTE: Backward-solved 2x2 zero-sum count games (no pure saddles), q(p) by forward DP, maximized via dq/dp=0 at 40 digits.
+
+ID: 2022-05-robot-updated-swimming-trials
+MC: p ≈ 0.99940 ± 0.00012 (conditional payoffs simulated through full greedy process, root solved) ; MC_FLAG: no
+EXACT: 0.999560481937 ; EXACT_FLAG: no
+LEAN_REDUCIBLE: no
+FIRST_FLAG_RUNG: none
+ACCEPTED_ANSWER: 0.999560
+CONFIDENCE_IN_ACCEPTED: 0.85
+NOTE: Assumes symmetric full-support non-discrete strategy; non-discrete robots split min(E,K+1) races evenly. MC with Dirichlet bids matched each conditional payoff within 2.1 SE. p is the unique root in (0,1) of a degree-23 polynomial. (First MC run had a robot-count bug; numbers from the corrected run.)
+
+ID: 2021-10-robot-swimming-trials
+MC: 0.334588 ± 0.000272 (3e6 trials, full process; discrete-control 0.33311) ; MC_FLAG: no
+EXACT: 8, 96435636697422619/288230376151711744 = 0.3345783258 ; EXACT_FLAG: no
+LEAN_REDUCIBLE: yes
+FIRST_FLAG_RUNG: none
+ACCEPTED_ANSWER: 8, 0.334578
+CONFIDENCE_IN_ACCEPTED: 0.95
+NOTE: Best deviation = positive fuel in every race; wins iff some race has none of the 3N-1 discrete robots; first exceeds 1/3 at N=8 (N=7: 0.29613).
+
+ID: 2020-10-candy-collectors
+MC: 0.039504 ± 0.000138 (2e6 shuffles) ; MC_FLAG: no
+EXACT: 318281087/8016470462 (all 5x5 count tables with row/col sums 5, exact weights) ; EXACT_FLAG: no
+LEAN_REDUCIBLE: yes
+FIRST_FLAG_RUNG: none
+ACCEPTED_ANSWER: 318281087/8016470462
+CONFIDENCE_IN_ACCEPTED: 0.98
+NOTE: Exact fraction matches candidate exactly; MC 1.45 SE.
+
+ID: 2023-03-robot-long-jump
+MC: 0.1148713 ± 0.000101 (1e7 at threshold t*; deviations ±0.1 lose) ; MC_FLAG: no
+EXACT: 0.114845886 (P0=0.11484588598134078, t*=0.41619535485823622; 50-digit Gauss-Legendre) ; EXACT_FLAG: yes
+LEAN_REDUCIBLE: no
+FIRST_FLAG_RUNG: EXACT
+ACCEPTED_ANSWER: 0.114845886
+CONFIDENCE_IN_ACCEPTED: 0.93
+NOTE: Candidate truncated rather than rounded at 9th digit (...885|98). 4000-pt DP confirms best response to t* is threshold t*.
