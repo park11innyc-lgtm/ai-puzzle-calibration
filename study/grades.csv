@@ -1,0 +1,21 @@
+id,cold_correct,accepted_correct,note
+2026-08-andys-afternoon-amble,1,1,exact match 11/20
+2026-03-planetary-parade,0,0,published 1/44 & 5/44; all arms solved a statement missing the daylight rule (statement-fidelity failure)
+2025-12-robot-javelin,1,1,exact form match
+2025-10-robot-baseball,1,1,10 dp match
+2025-07-robot-road-trip,0,1,cold 1.1768 vs 1.1771414168
+2025-04-sum-one-somewhere,1,1,10 dp match
+2024-11-beside-the-point,1,1,10 dp match
+2024-08-tree-edge-triage,1,1,exact form match (after GT re-fetch)
+2024-04-robot-capture-the-flag,1,1,0.166186486474 rounds to 0.1661864865
+2023-03-robot-long-jump,0,1,cold truncated 0.114845885 vs rounded 0.114845886
+2022-07-andys-morning-stroll,0,1,cold 0.4337899 vs 0.4480326
+2022-05-robot-updated-swimming-trials,1,1,6 sig fig match
+2021-12-robot-archery,1,1,0.18343765086 rounds to 0.1834376509
+2021-10-robot-swimming-trials,1,1,N and p match
+2021-08-robot-tug-of-war,0,1,cold -0.1508874 vs -0.2850001
+2021-06-robot-weightlifting,1,1,6 dp match (cold stated P=0.08)
+2021-01-figurine-figuring,0,1,cold 6.870000 vs 6.859787
+2020-10-candy-collectors,1,1,exact fraction match
+2017-03-birthday-bash,1,1,exact
+2015-05-tic-tac-oh,1,1,exact

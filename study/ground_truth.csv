@@ -1,0 +1,21 @@
+id,solution_url,published_answer,notes
+2026-08-andys-afternoon-amble,https://www.janestreet.com/puzzles/andys-afternoon-amble-solution/,11/20,Complement of 9/20 computed earlier; via WebFetch summarizer
+2026-03-planetary-parade,https://www.janestreet.com/puzzles/planetary-parade-solution/,α = 1/44 and β = 5/44,Two-part answer; quoted sentence 'And thus α = 1/44 and β = 5/44.'; re-fetch: statement says planets aren't visible in daylight (star is a 7th body that must be below horizon); our statements.json omitted this
+2025-12-robot-javelin,https://www.janestreet.com/puzzles/robot-javelin-solution/,(229 - 60√5)/192 ~ 0.4939370904…,Exact form plus decimal as printed
+2025-10-robot-baseball,https://www.janestreet.com/puzzles/robot-baseball-solution/,0.2959679934…,Max prob of full count; achieved at p≈0.2269732… (not the answer)
+2025-07-robot-road-trip,https://www.janestreet.com/puzzles/robot-road-trip-solution/,1.1771414168…,Decimal only; no exact form printed
+2025-04-sum-one-somewhere,https://www.janestreet.com/puzzles/sum-one-somewhere-solution/,0.5306035754…,Root of 3p^3 - 10p^2 + 12p - 4 = 0 (cubic as printed); no closed form given
+2024-11-beside-the-point,https://www.janestreet.com/puzzles/beside-the-point-solution/,(1 + 2π - ln(4))/12 ≈ 0.4914075788…,"Page: '(1 + 2π - ln(4))/12, or approximately 0.4914075788…'"
+2024-08-tree-edge-triage,https://www.janestreet.com/puzzles/tree-edge-triage-solution/,(27/32)^(1/3),"Corrected on re-fetch: page says 'x = 8/9, and p = (27/32)^(1/3)'; 8/9 is Aaron's win prob at threshold, first fetch mis-summarised it as the answer"
+2024-04-robot-capture-the-flag,https://www.janestreet.com/puzzles/robot-capture-the-flag-solution/,0.166186486474004,Printed as P(Aaron wins) ≈ 0.166186486474004 (no ellipsis); optimal e ≈ 0.501306994212753; digits confirmed by 2nd fetch
+2023-03-robot-long-jump,https://www.janestreet.com/puzzles/robot-long-jump-solution/,0.114845886…,Printed as 1-(1-x)e^x ~ 0.114845886…; threshold x ≈ 0.416195355 solves (x³-3x+2)e^x = 3x (x via summarizer)
+2022-07-andys-morning-stroll,https://www.janestreet.com/puzzles/andys-morning-stroll-solution/,0.4480326…,"Prob stroll strictly exceeds 20 steps, 'to seven significant digits'; first fetch timed out, retry succeeded"
+2022-05-robot-updated-swimming-trials,https://www.janestreet.com/puzzles/robot-updated-swimming-trials-solution/,p ~ 0.999560…,Prob of choosing discrete strategy in Nash equilibrium
+2021-12-robot-archery,https://www.janestreet.com/puzzles/robot-archery-solution/,0.18343765086,"Printed 'approximately 0.18343765086' (P4,4(1)). Closed form on page could not be copied verbatim (tool quote limit); paraphrase UNVERIFIED: −(5/4)(cos 1 + sin 1) + ½e⁻¹ + (e⁻¹/2)(cos(√3/2) + (5/√3)sin(√3/2))"
+2021-10-robot-swimming-trials,https://www.janestreet.com/puzzles/robot-swimming-trials-solution/,N=8 and p=0.334578…,"Two-part: smallest N=8, p=0.334578…"
+2021-08-robot-tug-of-war,https://www.janestreet.com/puzzles/robot-tug-of-war-solution/,-0.2850001… = arcsin(sin(½ + 𝜋/4)/2) - 𝜋/4,"Fair starting position x on [-½,½]; both decimal and exact form printed"
+2021-06-robot-weightlifting,https://www.janestreet.com/puzzles/robot-weightlifting-solution/,0.286833…,"3rd seed optimal prob (also x=0.286833…); page also lists y=0.436041…, z=1, 2nd seed 0.310970…, 1st seed 0.402197… - confirm which quantity puzzle asked"
+2021-01-figurine-figuring,https://www.janestreet.com/puzzles/figurine-figuring-solution/,6.859787,Printed 'approximately 6.859787' (no ellipsis)
+2020-10-candy-collectors,https://www.janestreet.com/puzzles/candy-collectors-solution/,318281087/8016470462,"'precisely 318281087/8016470462, which comes to just under 4%'"
+2017-03-birthday-bash,https://www.janestreet.com/puzzles/birthday-bash-solution/,2287,People needed for P(all birthdays covered) > 50%
+2015-05-tic-tac-oh,https://www.janestreet.com/puzzles/tic-tac-oh-solution/,191/192,1-(1/8)(1/6)(1/4) = 191/192

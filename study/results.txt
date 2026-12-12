@@ -1,0 +1,22 @@
+Cold accuracy: 14/20 = 70% [46%, 88%]
+  tier pre: 11/15 = 73% [45%, 92%]
+  tier near: 2/4 = 50% [7%, 93%]
+  tier post: 1/1 = 100% [2%, 100%]
+  excluding orchestrator-known: 12/16 = 75% [48%, 93%]
+  self-reported recall=1: 9/12 = 75% [43%, 95%]
+  self-reported recall=0: 5/8 = 62% [24%, 91%]
+Brier: 0.253  (constant-0.70 forecast: 0.210; always-0.5: 0.250)
+Mean stated P: 0.44 vs hit rate 0.70
+Reliability table (bin: n, mean stated P, hit rate):
+  [0.0,0.5): n=11, P=0.24, hit=0.55
+  [0.5,0.7): n=4, P=0.57, hit=1.00
+  [0.7,0.9): n=5, P=0.76, hit=0.80
+Confidently wrong (wrong, P>=0.8): 0  []
+Wrong cold answers: 6
+  rung MC: first catches 3 ['2022-07-andys-morning-stroll', '2021-08-robot-tug-of-war', '2021-01-figurine-figuring']; false alarms 0
+  rung EXACT: first catches 2 ['2025-07-robot-road-trip', '2023-03-robot-long-jump']; false alarms 0
+  missed by ladder: ['2026-03-planetary-parade']
+  Lean: completed 0; attempted 1 (birthday, INCOMPLETE); reducible-but-not-run 5
+Ladder-accepted accuracy: 19/20 = 95% [75%, 100%]
+  accepted-but-wrong: [('2026-03-planetary-parade', '0.93')]
+Adversary (Codex): true breaks 0, false breaks 0, misses 1 ['2026-03-planetary-parade']
