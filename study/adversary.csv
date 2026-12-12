@@ -1,0 +1,21 @@
+id,verdict,alt_answer,reason
+2015-05-tic-tac-oh,HOLD,,Exact exhaustive game recursion gives 191/192
+2017-03-birthday-bash,HOLD,,Coverage probability increases from 0.4994141713 at 2286 to 0.5003707839 at 2287
+2020-10-candy-collectors,HOLD,,Exact weighted contingency table enumeration reproduces the fraction
+2021-01-figurine-figuring,HOLD,,Exact combinatorial expectation gives 6.859787373340943
+2021-06-robot-weightlifting,HOLD,,Backward response indifference equations give 0.2868334471347628
+2021-08-robot-tug-of-war,HOLD,,Alternating turn integral equations give fair starting position -0.2850001217863375
+2021-10-robot-swimming-trials,HOLD,,Empty race probability first exceeds one third at N=8 with value 0.334578325799579
+2021-12-robot-archery,HOLD,,Record probability recursion gives 0.1834376508617634
+2022-05-robot-updated-swimming-trials,HOLD,,Occupancy based equilibrium indifference gives 0.9995604819367082
+2022-07-andys-morning-stroll,HOLD,,Exact honeycomb survival through twenty steps gives 0.4480325561718033
+2023-03-robot-long-jump,HOLD,,Equilibrium stopping threshold gives bust probability 0.1148458859813408
+2024-04-robot-capture-the-flag,HOLD,,Optimal radial response and distance minimization give 0.1661864864740085
+2024-08-tree-edge-triage,HOLD,,Alternating survival recursion develops a positive fixed point at p cubed equal to 27/32
+2024-11-beside-the-point,HOLD,,Circle intersection integration gives 0.49140757883831
+2025-04-sum-one-somewhere,HOLD,,Branching survival equations give 0.5306035754300
+2025-07-robot-road-trip,HOLD,,Encounter weighted loss minimization gives 1.177141416815499
+2025-10-robot-baseball,HOLD,,Statewise equilibrium recursion and optimization give 0.2959679933742722
+2025-12-robot-javelin,HOLD,,Conditional best response integration reproduces the exact expression
+2026-03-planetary-parade,HOLD,,Hemisphere conditioning gives alpha 1/32 and first order visibility expansion gives beta 3/16
+2026-08-andys-afternoon-amble,HOLD,,Coupled walk enumeration gives 0.550000000000019 with remaining probability below 1e-13

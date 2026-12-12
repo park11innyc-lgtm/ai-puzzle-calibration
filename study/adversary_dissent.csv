@@ -1,0 +1,4 @@
+id,alt_reading,alt_answer,text_supports,reason
+2021-06-robot-weightlifting,Require attained optimal choices at every public history with distinct continuous weights,No subgame-perfect equilibrium,alt,With prior success probabilities 1/2 and 3/4 the final robot approaches winning probability 8/15 but cannot attain it
+2021-12-robot-archery,Each robot independently draws one uniform aim point and reuses it every turn,1/4,unclear,Darrin wins exactly when its aim point is closest among four; equal skill does not explicitly require independent successive shots
+2025-04-sum-one-somewhere,The infinite downward path may start at any node,No such p,unclear,Existence probability is zero for p<=1/2 and one for p>1/2; the statement never explicitly requires starting at the root
